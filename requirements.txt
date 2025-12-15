@@ -1,2 +1,17 @@
 pyTelegramBotAPI
 requests
+app = "ggfhg"
+
+primary_region = "iad"
+
+[build]
+
+[env]
+
+[[services]]
+  internal_port = 8080
+  protocol = "tcp"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"
